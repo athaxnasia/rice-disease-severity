@@ -131,9 +131,12 @@ pcd-tugas-akhir.ipynb
 
 ---
 
-## Author
+## Nama Kelompok
 
-Nama: [Isi Nama Anda]
+Anggota Kelompok: 
+[1. Sofi Tulangow]
+[2. Cristalia Ambarita]
+[3. Gretchen Makarewa]
 
 Program Studi Informatika
 

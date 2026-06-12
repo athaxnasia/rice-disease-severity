@@ -1,0 +1,12 @@
+CLASSIFICATION REPORT — LINEAR
+============================================================
+              precision    recall  f1-score   support
+
+     Healthy       1.00      1.00      1.00        43
+        Mild       0.98      0.98      0.98        52
+    Moderate       0.95      0.95      0.95        20
+      Severe       1.00      1.00      1.00         5
+
+    accuracy                           0.98       120
+   macro avg       0.98      0.98      0.98       120
+weighted avg       0.98      0.98      0.98       120
